@@ -50,8 +50,7 @@ cadastro) e **minhAi Vendas** (gratuito para o lojista, 10% de comissão por ven
 
 ### MonitorIA — https://monitoria.cam
 Transforma as câmeras e o DVR/NVR já instalados em uma memória visual pesquisável: em vez de
-assistir horas de gravação, a pessoa procura o acontecimento por conversa. O vídeo contínuo não
-sai do local. Histórico de 365 dias. A partir de R$ 39,90 por câmera/mês.
+assistir horas de gravação, a pessoa procura o acontecimento por conversa. O processamento pode ser local ou em nuvem, conforme a configuração. A retenção depende do plano. A partir de R$ 39,90 por câmera/mês.
 
 ### FuncionarIA — https://funcionaria.net
 Funcionária digital que atende no balcão e nos canais online. A empresa cria a sua de graça,
@@ -85,21 +84,19 @@ nem Bombeiros.
 Convite digital de casamento, aniversário, debutante, chá de panela e vaquinha, montado por um
 assistente de IA em 10 etapas com prévia ao vivo. Endereço próprio (nome.conviteia.com),
 confirmação de presença, mural de recados e lista de presentes que recebe Pix.
-R$ 49,90 por convite ou R$ 999,90/mês ilimitado.
+Consulte as soluções e condições comerciais em conviteia.com.
 
-### ArteFinal — https://artefinal.app
+### ArteFinal — https://www.artefinal.app
 Arte-finalista com IA para gráficas, papelarias e designers: fechamento de arquivo com sangria,
 PDF/X-1a em CMYK ISO Coated v2, adesivo com faca de recorte, vetorização e conversões.
-Preview grátis e ilimitado, paga só o arquivo final. 20 créditos no cadastro.
+Prévia conforme o serviço e cobrança por serviço contratado.
 
 ### Pix Wiki — https://pix.wiki
 Link e QR Code de cobrança Pix com o nome do negócio (pix.wiki/seu-negocio). A confirmação do
-pagamento vem do banco, não do comprovante enviado pelo cliente — o que elimina o comprovante
-falso. Sem mensalidade e sem maquininha: 1% apenas no saque.
+pagamento vem do banco, não do comprovante enviado pelo cliente — reduzindo a dependência de comprovantes. Sem mensalidade e sem maquininha: 1% apenas no saque.
 
 ### ConsultaTec — https://consulta.tec.br
-Consulta de CPF e CNPJ avulsa. A pessoa digita o documento, o sistema identifica sozinho o tipo e
-mostra as consultas disponíveis com preço. Dados cadastrais a partir de R$ 3,00, pagos por Pix,
+Consultas avulsas de CPF, CNPJ e veículos. Informe o documento ou placa para verificar as opções e preços disponíveis, respeitando a finalidade legítima e a privacidade. Dados cadastrais a partir de R$ 3,00, pagos por Pix,
 sem assinatura e sem cadastro obrigatório. Também há restrições, score e protestos em cartório.
 
 ### min.IA — https://min.ia.br
