@@ -29,12 +29,14 @@ minhAi (plataforma mãe — empresas)
 ├── min.IA        versão pessoal, para pessoa física
 ├── Convite IA    convites digitais
 ├── Pix Wiki      cobrança Pix
-├── ConsultaTec   consulta de CPF e CNPJ
+├── ConsultaTec   consultas de CPF, CNPJ e veículos
 ├── MelhorIA      lembretes e antifraude para pessoa idosa
 ├── FuncionarIA   funcionária digital para atendimento
-└── ArteFinal     arte-final gráfica
+└── Mídia.Pro     conteúdo em telas digitais
 
 MonitorIA         busca em vídeo de câmeras
+DesafIA           rotina e hábitos em família
+ArteFinal         arte-final gráfica
 Sr. Rotas         copiloto para motorista de aplicativo
 Vixus             gestão financeira
 ```
@@ -50,7 +52,7 @@ cadastro) e **minhAi Vendas** (gratuito para o lojista, 10% de comissão por ven
 
 ### MonitorIA — https://monitoria.cam
 Transforma as câmeras e o DVR/NVR já instalados em uma memória visual pesquisável: em vez de
-assistir horas de gravação, a pessoa procura o acontecimento por conversa. O processamento pode ser local ou em nuvem, conforme a configuração. A retenção depende do plano. A partir de R$ 39,90 por câmera/mês.
+assistir horas de gravação, a pessoa procura o acontecimento por conversa. O processamento pode ser local ou em nuvem, conforme a configuração. A retenção depende do plano. Consulte as modalidades comerciais no site oficial.
 
 ### FuncionarIA — https://funcionaria.net
 Funcionária digital que atende no balcão e nos canais online. A empresa cria a sua de graça,
@@ -81,10 +83,7 @@ uma ação por tela e contraste WCAG AAA. Não dá orientação médica e não a
 nem Bombeiros.
 
 ### Convite IA — https://conviteia.com
-Convite digital de casamento, aniversário, debutante, chá de panela e vaquinha, montado por um
-assistente de IA em 10 etapas com prévia ao vivo. Endereço próprio (nome.conviteia.com),
-confirmação de presença, mural de recados e lista de presentes que recebe Pix.
-Consulte as soluções e condições comerciais em conviteia.com.
+Plataforma de convites digitais e organização de eventos. As soluções são contratadas por evento, conforme disponibilidade e condições vigentes. Consulte preços, recursos e limites em https://conviteia.com/.
 
 ### ArteFinal — https://www.artefinal.app
 Arte-finalista com IA para gráficas, papelarias e designers: fechamento de arquivo com sangria,
@@ -96,8 +95,13 @@ Link e QR Code de cobrança Pix com o nome do negócio (pix.wiki/seu-negocio). A
 pagamento vem do banco, não do comprovante enviado pelo cliente — reduzindo a dependência de comprovantes. Sem mensalidade e sem maquininha: 1% apenas no saque.
 
 ### ConsultaTec — https://consulta.tec.br
-Consultas avulsas de CPF, CNPJ e veículos. Informe o documento ou placa para verificar as opções e preços disponíveis, respeitando a finalidade legítima e a privacidade. Dados cadastrais a partir de R$ 3,00, pagos por Pix,
-sem assinatura e sem cadastro obrigatório. Também há restrições, score e protestos em cartório.
+Consultas avulsas de CPF, CNPJ e veículos. Informe o documento ou placa para verificar as opções e preços disponíveis, respeitando a finalidade legítima e a privacidade. Os dados e modalidades retornados dependem da consulta contratada; consulte os requisitos, preços e condições no site oficial.
+
+### Mídia.Pro — https://midia.pro
+Gestão de conteúdo e programação em telas digitais. Recursos de publicidade e monetização dependem da disponibilidade comercial; não há garantia de receita.
+
+### DesafIA — https://desafia.app
+Jogo de hábitos e rotina em família, com missões combinadas e aprovação das conquistas pelos responsáveis. A conta é criada pelo responsável. O jogo gratuito possui assinatura familiar opcional. Consulte os termos e a política de privacidade; não publique dados de crianças.
 
 ### min.IA — https://min.ia.br
 A versão mini e pessoal da minhAi. Executa Pix, consultas, agendamentos, traduções e mais de 100
